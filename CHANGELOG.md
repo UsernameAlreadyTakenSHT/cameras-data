@@ -43,14 +43,10 @@ Each version in English, with the French text folded below it.
 ### Added
 - Confirmation before deleting a downloaded map in Offline, with the space it takes.
 
-Installs over 0.2.x without uninstalling.
-
 <details><summary>Français</summary>
 
 ### Ajouté
 - Confirmation avant de supprimer une carte téléchargée dans Hors-ligne, avec la place qu'elle occupe.
-
-Se met à jour par-dessus la 0.2.x, sans désinstaller.
 
 </details>
 
@@ -60,15 +56,11 @@ Se met à jour par-dessus la 0.2.x, sans désinstaller.
 - "Clear cache" (layers menu) erases everything kept automatically: browsed maps, street photos and online searches. It asks for confirmation with the space used, then shows the space freed. Maps downloaded in Offline are kept.
 - Two-finger map rotation. As soon as the map is rotated, a compass button appears above "My location": a tap puts north back up.
 
-Installs over 0.2.x without uninstalling.
-
 <details><summary>Français</summary>
 
 ### Ajouté
 - « Vider le cache » (menu des calques) efface tout ce qui est gardé automatiquement : cartes parcourues, photos de rue et recherches en ligne. Il demande confirmation en indiquant la place occupée, puis affiche la place libérée. Les cartes téléchargées dans Hors-ligne sont conservées.
 - Rotation de la carte à deux doigts. Dès que la carte est tournée, un bouton boussole apparaît au-dessus de « Ma position » : un appui remet le nord en haut.
-
-Se met à jour par-dessus la 0.2.x, sans désinstaller.
 
 </details>
 
@@ -80,8 +72,6 @@ Se met à jour par-dessus la 0.2.x, sans désinstaller.
 ### Fixed
 - The "The map does not load" banner no longer appears while zooming or moving the map: it waits for failures lasting at least 4 seconds.
 
-Installs over 0.2.0 without uninstalling.
-
 <details><summary>Français</summary>
 
 ### Ajouté
@@ -89,8 +79,6 @@ Installs over 0.2.0 without uninstalling.
 
 ### Corrigé
 - Le bandeau « La carte ne se charge pas » n'apparaît plus en zoomant ou en déplaçant la carte : il attend des échecs qui durent au moins 4 secondes.
-
-Se met à jour par-dessus la 0.2.0, sans désinstaller.
 
 </details>
 
