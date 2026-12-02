@@ -6,7 +6,7 @@
 > For transparency: this project is developed with the help of AI (Claude Code). Review the code accordingly before relying on it.
 
 > [!NOTE]
-> Personal project: releases are published on GitHub only. The app covers France only.
+> Personal project: releases are published on GitHub only. The app covers France only. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
 Android map of surveillance cameras in France: IGN base maps, cameras mapped by OpenStreetMap,
 fixed speed cameras, address search, optional street-level photos. It also works offline.

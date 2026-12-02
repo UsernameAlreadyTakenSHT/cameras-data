@@ -6,7 +6,7 @@
 > Par transparence : ce projet est développé avec l'aide d'une IA (Claude Code). Relisez le code en conséquence avant de vous y fier.
 
 > [!NOTE]
-> Projet personnel : les versions sont publiées sur GitHub uniquement. L'appli ne couvre que la France.
+> Projet personnel : les versions sont publiées sur GitHub uniquement. L'appli ne couvre que la France. Voir [CHANGELOG.fr.md](CHANGELOG.fr.md) pour les changements de chaque version.
 
 Appli Android de cartographie des caméras de surveillance en France : fonds de carte de l'IGN,
 caméras recensées par OpenStreetMap, radars fixes, recherche d'adresse, photos de rue en option.
