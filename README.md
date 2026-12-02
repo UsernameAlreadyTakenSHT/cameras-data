@@ -1,3 +1,5 @@
+<img src="branding/logo.svg" width="96" align="right" alt="">
+
 # Caméras
 
 **English** · [Français](README.fr.md)
@@ -70,7 +72,7 @@ The APK is written to `app/build/outputs/apk/debug/` (about 290 MB). Tests:
 
 ## Credits & Licensing
 
-- **Logo icon**: a map pin with a lens, drawn for this app.
+- **Logo icon**: dome camera from [Tabler Icons](https://github.com/tabler/tabler-icons) (`device-cctv-filled`), MIT License.
 
 ### Data sources
 

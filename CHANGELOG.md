@@ -2,9 +2,10 @@
 
 Each version in English, with the French text folded below it.
 
-## Unreleased
+## v0.2.5 — 2026-12-02
 
 ### Changed
+- New app icon: a dome surveillance camera on sky blue, in the style of the author's other apps; it also follows the themed icons of Android 13+.
 - Dependencies updated: Android Gradle plugin 9.5.3, Kotlin 2.5.0, Compose BOM 2026.11.01, MapLibre 13.8.0, Gradle 9.9.3. OkHttp stays on 4.12.0, the version MapLibre itself is built against.
 - README in English and French, and this changelog in both languages.
 - The project is now under the MIT License (the data keep their own licenses).
@@ -12,6 +13,7 @@ Each version in English, with the French text folded below it.
 <details><summary>Français</summary>
 
 ### Modifié
+- Nouvelle icône : une caméra de surveillance dôme sur bleu ciel, dans le style des autres applis de l'auteur ; elle suit aussi les icônes à thème d'Android 13+.
 - Dépendances mises à jour : plugin Android Gradle 9.5.3, Kotlin 2.5.0, Compose BOM 2026.11.01, MapLibre 13.8.0, Gradle 9.9.3. OkHttp reste en 4.12.0, la version avec laquelle MapLibre est lui-même construit.
 - README en anglais et en français, et ce journal dans les deux langues.
 - Le projet est désormais sous licence MIT (les données gardent leurs propres licences).

@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Map pin with a lens in its centre, inside the adaptive icon safe zone (66dp circle of 108dp). -->
+<!--
+    Launcher foreground: a dome surveillance camera, dark on the app's sky blue, in the same flat
+    style as the author's other apps (MasterClock, Games, TrashMails, TrackStuff, Radio). The camera
+    is Tabler Icons' device-cctv-filled (MIT).
+
+    The glyph's 24-unit box is scaled to 45dp around the centre, well inside the 66dp a launcher
+    never crops. One opaque shape, so the same drawable serves as the themed (monochrome) icon.
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <path
-        android:fillColor="#FFFFFF"
-        android:fillType="evenOdd"
-        android:pathData="M54,28c-11,0 -20,8.6 -20,19.6c0,14 20,33.4 20,33.4s20,-19.4 20,-33.4C74,36.6 65,28 54,28zM54,56.5a9,9 0,1 1,0 -18a9,9 0,1 1,0 18z" />
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M54,47.5m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:pivotX="12"
+        android:pivotY="12"
+        android:scaleX="0.4167"
+        android:scaleY="0.4167">
+        <path
+            android:fillColor="#1D2028"
+            android:pathData="M20 8v6a8 8 0 1 1 -16 0v-6zm-8 2a4 4 0 0 0 -3.996 3.826l-.004 .174a4 4 0 1 0 4 -4m.01 3a1 1 0 0 1 .117 1.993l-.127 .007a1 1 0 0 1 -.117 -1.993zm-10.01 -8v-1a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v1a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2" />
+    </group>
 </vector>

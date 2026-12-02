@@ -1,3 +1,5 @@
+<img src="branding/logo.svg" width="96" align="right" alt="">
+
 # Caméras
 
 [English](README.md) · **Français**
@@ -73,7 +75,7 @@ L'APK sort dans `app/build/outputs/apk/debug/` (environ 290 Mo). Tests :
 
 ## Crédits et licences
 
-- **Icône** : une épingle de carte avec un objectif, dessinée pour l'appli.
+- **Icône** : caméra dôme de [Tabler Icons](https://github.com/tabler/tabler-icons) (`device-cctv-filled`), licence MIT.
 
 ### Sources des données
 
