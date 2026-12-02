@@ -1,68 +1,87 @@
 # Caméras
 
-Appli Android de cartographie des caméras de surveillance en France : fonds de carte de l'IGN,
-caméras recensées par OpenStreetMap, radars fixes, recherche d'adresse, photos de rue en option.
-Elle fonctionne aussi sans connexion.
+**English** · [Français](README.fr.md)
 
-Télécharger l'APK : [Releases](../../releases).
+> [!WARNING]
+> For transparency: this project is developed with the help of AI (Claude Code). Review the code accordingly before relying on it.
 
-## Fonctions
+> [!NOTE]
+> Personal project: releases are published on GitHub only. The app covers France only.
 
-- **Fonds de carte** : Plan IGN ou photographies aériennes, téléchargeables par France entière ou
-  par région pour le hors-ligne.
-- **Caméras de surveillance** : une couleur par type (fixe, orientable, dôme, gardien, lecture de
-  plaques), regroupées en grappes aux petits zooms ; toucher un point affiche sa fiche.
-- **Radars fixes** : type, vitesse limite, date de mise en service. Aucune alerte en conduite.
-- **Recherche** : adresse ou lieu, coordonnées (`48.8566, 2.3522`, `48°51'24"N 2°21'08"E`…) ou
+Android map of surveillance cameras in France: IGN base maps, cameras mapped by OpenStreetMap,
+fixed speed cameras, address search, optional street-level photos. It also works offline.
+
+<a href="https://github.com/UsernameAlreadyTakenSHT/cameras-data/releases/latest"><img src="branding/get-it-on-github.png" alt="Get it on GitHub" height="55"></a>
+<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2FUsernameAlreadyTakenSHT%2Fcameras-data"><img src="branding/get-it-on-obtainium.png" alt="Get it on Obtainium" height="55"></a>
+
+## Features
+
+- **Base maps**: IGN map or aerial photographs, downloadable for all of France or by region for
+  offline use.
+- **Surveillance cameras**: one colour per type (fixed, pan-tilt, dome, guard, licence-plate
+  reader), grouped into clusters at low zoom; tapping a point shows its details.
+- **Fixed speed cameras**: type, speed limit, date of commissioning. No alerts while driving.
+- **Search**: address or place, coordinates (`48.8566, 2.3522`, `48°51'24"N 2°21'08"E`…) or
   geohash (`u09tunqu`).
-- **Appui long sur la carte** : liens « Voir dans » Mapillary, Google Street View, Google Maps et
-  Apple Plans, qui s'ouvrent hors de l'appli.
-- **Photos de rue Panoramax**, désactivées par défaut : aucune requête tant que la case n'est pas
-  cochée. Ensuite, l'appui long affiche aussi la photo la plus proche.
+- **Long press on the map**: "View in" links to Mapillary, Google Street View, Google Maps and
+  Apple Maps, which open outside the app.
+- **Panoramax street photos**, off by default: no request is made until the box is ticked. Then
+  a long press also shows the nearest photo.
 
-## En ligne et hors-ligne
+## Online and offline
 
-Ce qui sert hors connexion est fourni avec l'appli ; avec du réseau, l'appli préfère les données
-en ligne, plus récentes.
+What works without a connection ships with the app; with a network, the app prefers the online
+data, which is more recent.
 
-| Donnée | Hors connexion | Avec connexion |
+| Data | Offline | Online |
 |---|---|---|
-| Fonds de carte | zones téléchargées et zones déjà parcourues | tuiles de l'IGN |
-| Adresses | base nationale intégrée (26 millions d'adresses) | géocodage de l'IGN |
-| Caméras | fichier intégré | la zone affichée est relue dans OpenStreetMap |
-| Radars | liste intégrée | — |
-| Photos de rue | celles déjà vues (cache) | Panoramax |
+| Base maps | downloaded areas and areas already browsed | IGN tiles |
+| Addresses | built-in national database (26 million addresses) | IGN geocoding |
+| Cameras | built-in file | the area on screen is re-read from OpenStreetMap |
+| Speed cameras | built-in list | — |
+| Street photos | those already seen (cache) | Panoramax |
 
-**Mise à jour mensuelle.** Le 1er de chaque mois, une tâche GitHub Actions
-(`.github/workflows/data.yml`) refabrique les adresses, les caméras et les radars et les publie
-dans la release `data`. Au lancement, au plus une fois par mois, l'appli ne télécharge que ce qui
-a changé ; la base d'adresses (environ 190 Mo) et la revérification des cartes téléchargées
-attendent le Wi-Fi. Les téléphones n'interrogent donc jamais les serveurs sources pour des jeux de
-données entiers.
+**Monthly update.** On the 1st of each month, a GitHub Actions job
+(`.github/workflows/data.yml`) rebuilds the addresses, cameras and speed cameras and publishes
+them in the `data` release. At launch, at most once a month, the app downloads only what has
+changed; the address database (about 190 MB) and the re-check of downloaded maps wait for Wi-Fi.
+Phones therefore never query the source servers for whole datasets.
 
-**Cache.** Photos et recherches en ligne sont gardées sur le téléphone (300 Mo au plus) et
-réaffichées sans requête ; « Vider le cache » se trouve dans le menu des calques.
+**Cache.** Photos and online searches are kept on the phone (300 MB at most) and shown again
+without a request; "Clear cache" is in the layers menu.
 
-## Compiler
+## Privacy
+
+Caméras collects nothing: no analytics, no ads, no trackers. Location, when granted, only shows
+your position on the map. Network requests go to the data sources below (IGN, OpenStreetMap,
+Panoramax once enabled) and to this repository's `data` release for the monthly update.
+
+## Build
 
 ```
-python tools/build_data.py addresses DOSSIER_DE_CACHE
+python tools/build_data.py addresses CACHE_FOLDER
 gradlew.bat :app:assembleDebug
 ```
 
-La première commande fabrique la base d'adresses (358 Mo, trop lourde pour le dépôt) dans
-`app/src/main/assets/` ; `radars` et `cameras` refabriquent de même les deux autres fichiers.
-L'APK sort dans `app/build/outputs/apk/debug/` (environ 290 Mo). Tests :
+The first command builds the address database (358 MB, too heavy for the repository) into
+`app/src/main/assets/`; `radars` and `cameras` rebuild the other two files the same way.
+The APK is written to `app/build/outputs/apk/debug/` (about 290 MB). Tests:
 `gradlew.bat :app:testDebugUnitTest`.
 
-## Sources et licences des données
+## Credits & Licensing
 
-| Donnée | Source | Licence |
+- **Logo icon**: a map pin with a lens, drawn for this app.
+
+### Data sources
+
+| Data | Source | License |
 |---|---|---|
-| Fonds de carte | [Géoplateforme IGN](https://cartes.gouv.fr/) | Licence Ouverte 2.0 |
-| Adresses | [Base Adresse Nationale](https://adresse.data.gouv.fr/) | Licence Ouverte 2.0 |
-| Caméras | © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright) | ODbL |
-| Radars | [Ministère de l'Intérieur](https://www.data.gouv.fr/datasets/liste-des-radars-fixes-en-france) | Licence Ouverte 2.0 |
-| Photos de rue | [Panoramax](https://panoramax.fr/) | licences ouvertes |
+| Base maps | [Géoplateforme IGN](https://cartes.gouv.fr/) | Licence Ouverte 2.0 |
+| Addresses | [Base Adresse Nationale](https://adresse.data.gouv.fr/) | Licence Ouverte 2.0 |
+| Cameras | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | ODbL |
+| Speed cameras | [Ministère de l'Intérieur](https://www.data.gouv.fr/datasets/liste-des-radars-fixes-en-france) | Licence Ouverte 2.0 |
+| Street photos | [Panoramax](https://panoramax.fr/) | open licenses |
 
-La carte est affichée par [MapLibre Native](https://maplibre.org/), sans clé d'API.
+The map is drawn by [MapLibre Native](https://maplibre.org/), with no API key.
+
+Project licensed under the [MIT License](LICENSE). The license covers the code only: the data keep the licenses listed above.
